@@ -1,0 +1,451 @@
+{"text": "Encapsulation is the process of wrapping data and methods into a single unit called a class. It also helps protect data using access modifiers.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Inheritance means one class gets properties from another class. It helps reuse code.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Java is good and like it has many things and basically it is used for programming and stuff.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 1}
+{"text": "My name is Rahul. I am a computer science student. I enjoy learning programming and solving problems. I want to improve my skills through this opportunity.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My strength teamwork and I can work good with people. I am also hardworking but sometimes I take more time to complete work.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 3}
+{"text": "I want this job because I need job and company is good and I think it is good for me and I want to work here because it is a good company.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "Polymorphism means one thing can take many forms. In Java, method overloading and method overriding are examples of polymorphism.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Python is a programming language. It is easy to learn and it has libraries like NumPy and Pandas which are useful for data analysis.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "A database is used to store data. SQL is used to communicate with relational databases and retrieve information.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Operating system is software and basically it manages computer and all the hardware and software and it is important for computer.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "A process is a program in execution. A thread is a smaller unit of execution within a process. Multiple threads can share process resources.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Stack follows LIFO which means last in first out. Queue follows FIFO which means first in first out.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Binary search works on a sorted array. It repeatedly divides the search space into two halves, giving O(log n) time complexity.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am a final year computer science student. I have learned Java, Python and SQL. I enjoy developing projects and improving my problem solving skills.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My weakness is that sometimes I spend too much time checking my work. I am improving by setting time limits and prioritizing tasks.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I want to join your company because it provides opportunities to learn, work with experienced people and contribute to real projects.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Basically DBMS is like database management and it manages data and there are tables and rows and columns and it is useful.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "In Java, an array stores multiple values of the same data type. Its elements are accessed using an index, starting from zero.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Normalization is used to reduce data redundancy in database tables. It also helps maintain data consistency.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Deadlock happens when processes are waiting for each other and none of them can continue. Four conditions are mutual exclusion, hold and wait, no preemption and circular wait.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Machine learning is when computer learns from data and makes predictions. It is used in many applications like recommendation systems.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "I am hardworking. I like teamwork. I know programming. I want job. I am good. I can do everything.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "My greatest achievement is completing an academic project with my teammates. I learned how to divide tasks, solve problems and coordinate with others.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I don't know everything about this topic, but I would try to understand it by reviewing the basic concepts and practising relevant examples.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Encapsulation is when data and methods are put together but I am not sure how it works and maybe it is related to inheritance also.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "I want to become a software developer because I enjoy solving problems and building applications. I also want to keep learning new technologies.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Abstraction means hiding implementation details and showing only essential features. For example, an abstract class can define methods that subclasses implement.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Abstraction is hiding things. It is used in Java and there are abstract classes and interfaces and I think it is important.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Abstraction means like hiding the details and showing important things. I cannot explain more but it is something related to OOP.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A constructor is a special member of a class that initializes objects. It has the same name as the class and does not have a return type.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Constructor is used when object is created. It is a method but it does not return anything and it has same name like class.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Python list is mutable, which means its elements can be changed after creation. A tuple is immutable, so its elements cannot be changed after creation.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "List and tuple both store data. List can change but tuple cannot change. They are used in Python.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "List is tuple and tuple is list. Both are same and we can change everything in both of them.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A primary key uniquely identifies each row in a table. It cannot contain duplicate or NULL values.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Primary key is a key in database and it is important for tables and it helps to identify things and basically it is used for data.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "A deadlock occurs when two or more processes wait indefinitely for resources held by each other. Four necessary conditions are mutual exclusion, hold and wait, no preemption and circular wait.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Deadlock is when processes are stuck and waiting for resources. They cannot continue because they are waiting for each other.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Deadlock means computer gets stuck and all processes stop working. It happens when system has problems.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "CPU scheduling determines which process gets the CPU next. Common algorithms include FCFS, SJF, Priority Scheduling and Round Robin.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Round Robin scheduling gives each process a fixed time slice called a time quantum. If the process does not finish, it goes back to the ready queue.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Scheduling is used by operating system. It decides which process will execute and there are many types of scheduling.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "A thread is the smallest unit of CPU execution within a process. Threads of the same process can share memory and other resources.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Thread is something inside process and it does tasks. Multiple threads can work and make things faster.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A stack is a linear data structure that follows Last In First Out. Insertion and deletion take place at the top.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Queue follows FIFO. We insert elements at the rear and remove elements from the front.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Linked list contains nodes. Each node stores data and a reference to the next node. Unlike arrays, nodes do not need contiguous memory locations.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Linked list is a list where data is connected. It is useful and has nodes and pointers and we can insert data.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Binary search finds an element in a sorted collection by repeatedly dividing the search interval into two halves. Its time complexity is O(log n).", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Linear search checks elements one by one until it finds the target or reaches the end. Its worst-case time complexity is O(n).", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Recursion is when a function calls itself to solve smaller versions of a problem. It needs a base case to stop the recursive calls.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Recursion means calling function again and again. It is used in programming and sometimes it can be useful.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Time complexity describes how an algorithm's running time grows with input size. Big O notation is commonly used to express an upper bound.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "O of n means it takes n time and O of one means constant time. These are used to calculate algorithms.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Method overloading occurs when multiple methods in the same class have the same name but different parameter lists. It is an example of compile-time polymorphism in Java.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Method overriding happens when a subclass provides its own implementation of a method inherited from its parent class. It supports runtime polymorphism.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Interface is used in Java to define a contract that implementing classes must follow. It supports abstraction and allows classes to implement multiple interfaces.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Exception handling helps manage runtime errors. Java uses try, catch, finally, throw and throws for exception handling.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Java has checked and unchecked exceptions. Checked exceptions are checked at compile time, while unchecked exceptions occur at runtime.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "String is immutable in Java. Once a String object is created, its value cannot be changed. Operations that appear to modify it create a new String.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "In Java array size is fixed after creation but ArrayList can grow and shrink dynamically. ArrayList also provides methods to add and remove elements.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Python dictionary stores data in key value pairs. Keys are unique and values can be accessed using their keys.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "A Python function is a reusable block of code defined using the def keyword. It can accept parameters and return a result.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Python is interpreted and dynamically typed. It has simple syntax and supports different programming paradigms.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "A foreign key is a column or group of columns that references a candidate key, usually a primary key, in another table. It helps maintain referential integrity.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "An inner join returns rows with matching values in both tables. A left join returns all rows from the left table and matching rows from the right table.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Normalization is making tables better and reducing repeated data. There are different normal forms in database.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Machine learning enables systems to learn patterns from data and make predictions without being explicitly programmed for every task.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Supervised learning uses labelled data for training. Unsupervised learning works with unlabelled data to discover patterns or groups.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Overfitting occurs when a model learns the training data too closely, including noise. It performs well on training data but poorly on unseen data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My biggest strength is adaptability. I can learn new tools and concepts, and I try to apply what I learn in practical projects.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I sometimes feel nervous when speaking in front of a large audience. I am working on this by practising presentations and participating in discussions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I handled a difficult academic project by dividing it into smaller tasks, discussing problems with my teammates and completing each part systematically.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "If I disagree with a teammate, I first listen to their reasoning. Then I explain my perspective and try to find a solution that supports the team's goal.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I do not know the answer to that question right now. I would like to understand the concept and learn how to solve this type of problem.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I want to work in software development because I enjoy programming, solving problems and creating applications that can be useful to people.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "The thing is data and then methods are there and it is like together but also private and public and that is what happens in the class.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A database stores information. It helps applications retrieve and update data. Tables organize information into rows and columns.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Basically, actually, Java is a language and Java is used for coding and coding is done using Java, which is a programming language.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 1}
+{"text": "Because the process waits for the resource, and another process has it, and the first process cannot continue, so this is deadlock.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A stack follows LIFO. The last inserted element is the first one removed. Push and pop are its basic operations.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "The last one goes first and then the other one and it is like a stack of things, so it works in that way.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "My strength is problem solving. I enjoy breaking difficult tasks into smaller steps. I practise regularly to improve my programming skills.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My strength are teamwork and communication. I works well with other people and I can explain my ideas clearly.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "I am a student and I have done projects and I learned many things and I know Java and Python and I want to work in your company.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "I am interested in this role because it matches my programming skills. I also want to learn from experienced developers and contribute to the team.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "In database, primary key identify rows and foreign key connect tables and there is many types of keys in database.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "The primary key uniquely identifies a row in a table. A foreign key references a key in another table to establish a relationship.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Python is easy. Python is simple. Python has libraries. Python is used in many fields. Python is popular.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 2}
+{"text": "A tuple is immutable, which means its elements cannot be reassigned after creation. A list is mutable and supports modifications.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "List and tuple are used to store data, one can change and one cannot, and they are both collections in Python.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "I faced a project deadline. I divided the work into smaller tasks, discussed progress with my teammates and completed the project on time.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I did project. Then project had problem. We did work. Finally it was completed. It was a good experience.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "I am interested in learning new technologies, and I try to practise them through small projects. I also enjoy solving coding problems.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I want job because job is important and company is good and I need experience and I want to work and learn and earn.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "I sometimes hesitate before asking for help. I am improving by communicating earlier when I face a problem.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "The algorithm is fast. It uses binary search. The array must be sorted. It checks the middle element and removes half the search space each time.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Binary search checks the middle element of a sorted array. It repeatedly halves the search range, so its time complexity is O(log n).", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Binary search is used for searching and it is faster and it checks values and it works on arrays and it is an algorithm.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "A process is a program in execution. It has its own process state and resources. Threads are execution units within a process.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Process and thread are same things but thread is smaller and process is bigger and both are used by operating system.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "An operating system manages hardware and software resources. It provides services such as process management, memory management and file management.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Operating system manage memory and process. It also manages files and hardware and it help user to use computer.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 3}
+{"text": "Overfitting means a model learns training examples too closely, including noise. As a result, it may perform poorly on new data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Machine learning is computer learning from data and then it makes prediction and there are many types and it is used everywhere.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Supervised learning uses labelled examples. The model learns the relationship between inputs and known outputs to make predictions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Supervised learning uses data. Unsupervised learning also uses data. They are both machine learning methods and are useful.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 3}
+{"text": "I would first understand the problem, identify possible solutions and compare their advantages. Then I would choose an approach and test it.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "First I will do something and then maybe another thing and after that I will see what happens and try to solve it.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "I enjoy working in teams because people can share different ideas. I also take responsibility for completing my assigned tasks.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Teamwork is good and people work together and everyone does work and then the work gets done and it is teamwork.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "I am not familiar with that particular concept yet. I would review its fundamentals, study an example and practise implementing it.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I don't know this topic. Maybe it is related to programming and there are some concepts and I have to learn it.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "A constructor initializes an object when it is created. In Java, its name matches the class name and it has no return type.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Constructor is called when object create. It initialize values and it is having same name of class.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "I want to improve my communication skills. I practise explaining technical topics aloud, organize my thoughts before speaking and ask for feedback.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "The operating system manages computer resources. It controls processes, memory and files. It also provides an interface between users and hardware.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Operating system manage the process and memory. It also control files and devices and help the user to interact with computer.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 3}
+{"text": "Computer has many things and operating system is there and it does things and the things are managed by it.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "A process is a program in execution. A process has its own memory space and resources. A thread is an execution unit within a process.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "A process is running program. Thread are smaller part of process and they share memory.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Process and thread are used in operating system. Process is there and thread is there and both do execution and many things happen.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 1}
+{"text": "Deadlock occurs when processes wait indefinitely for resources held by one another. Four conditions are mutual exclusion, hold and wait, no preemption and circular wait.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Deadlock happen when process waiting for resource and other process also waiting and nobody can continue.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Deadlock is a problem and it happens in computer and process cannot work because something is not available and it is waiting.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "CPU scheduling selects a process from the ready queue for execution. Algorithms include FCFS, SJF, Priority Scheduling and Round Robin.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "CPU scheduling is when CPU choose process for executing. There are many algorithms and they are used for scheduling.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 3}
+{"text": "Scheduling is process and CPU and the process gets CPU and then another process and it is all about CPU.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 1}
+{"text": "Virtual memory allows a process to use an address space larger than available physical memory. It uses secondary storage to support this abstraction.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Virtual memory helps computer memory and it is used when memory is less and it provides more memory.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Virtual memory are memory and it make the computer memory bigger and it is useful for running program.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "A stack follows Last In First Out. The push operation inserts an element, while pop removes the top element.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Stack follows LIFO and the last element comes first and it is used in programming for many operations.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Stack means last first and there are elements and we put and remove things and it works like that.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "A queue follows First In First Out. Elements are inserted at the rear and removed from the front.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Queue is first in first out and elements is inserted from rear and deleted from front.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Queue is used for storing and then it is first and then last and the first thing is done and then other things.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 1}
+{"text": "A linked list consists of nodes. Each node stores data and a reference to the next node. Nodes do not need contiguous memory locations.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Linked list contain nodes and each node have data and address of next node.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Linked list is list and it has data and nodes and pointers and it can be changed and it is different from array.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Binary search requires sorted data. It compares the target with the middle element and repeatedly halves the search interval. Its time complexity is O(log n).", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Binary search is fast because it checks middle and then searches left or right. It works on sorted arrays.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Binary search find element and it checks middle and then goes somewhere and it is faster than linear search.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "Recursion occurs when a function calls itself. A base case stops the recursive calls, preventing infinite recursion.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Recursion is a function calling itself and it need a base case for stopping.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Function call function and again function and it continues and there is a condition and it is recursion.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "An array stores elements of the same declared type in indexed positions. In Java, array indices start at zero and the array length is fixed after creation.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Array store multiple values and we access using index and it start from zero.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Array is a collection and it is used for storing and it has indexes and many values are there.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "An algorithm is a finite sequence of steps for solving a problem. A good algorithm should be correct and terminate after a finite number of steps.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Algorithm is steps to solve problem and it is used in coding and it should give output.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Algorithm is like coding and then steps and output and it is something which computer does for solving.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "A class is a blueprint for creating objects. An object is an instance of a class containing state and behaviour.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Class is blueprint and object is instance of class. Object have data and methods.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Class is object and object is class and both are used in Java and they contain methods and data.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "Encapsulation combines data and methods into a single unit and restricts direct access to internal state using access controls.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Encapsulation is wrapping data and methods together. It also helps protect data using access modifiers.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Encapsulation means data hiding and methods and class and everything is combined and it is important in OOP.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Inheritance allows a class to acquire accessible properties and methods from another class. It supports code reuse and class hierarchies.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Inheritance is when child class gets properties from parent class and it helps reuse code.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Inheritance is when one class gets things and other class gives things and it is used for reusing and programming.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Polymorphism means one interface or method name can represent different behaviours depending on the object or arguments.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Polymorphism means many forms. In Java, method overloading and overriding demonstrate different forms of polymorphism.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Polymorphism is many forms and it is used in Java and things can be different and it has methods.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "An interface defines a contract that implementing classes must follow. It supports abstraction and allows a class to implement multiple interfaces.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Interface is used for abstraction and class implements it and methods are written in class.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Interface are used and class implement interface and it have methods and it is abstraction.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "A constructor initializes a newly created object. In Java, a constructor has the same name as its class and has no declared return type.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Constructor is called when object is created and it initialize the object.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Constructor is a method and it is called and object is there and it does initialization and other things.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "Exception handling manages exceptional situations during program execution. Java provides try, catch, finally, throw and throws for this purpose.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Exception handling helps to handle errors and we use try and catch blocks in Java.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Exception handling are used when error happens and try catch is there and it handle the errors.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "A Python dictionary stores key-value pairs. Keys must be unique, and values can be retrieved using their corresponding keys.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Dictionary store data in key value pairs and we can get value using key.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Dictionary has keys and values and it is used in Python and data is stored and retrieved.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A Python list is mutable, so its elements can be changed. A tuple is immutable, so its elements cannot be reassigned after creation.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "List can be changed but tuple cannot be changed after creation. Both store collections of elements.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "List and tuple are both same and they store data but one is changeable and other is not and Python uses both.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "A Python function is a reusable block of code defined with def. It can accept parameters and return a value.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Function is used for reusing code and we define it with def keyword.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Function are used to do task and it is written using def and it can be called many time.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 3}
+{"text": "A database is an organized collection of data. A DBMS provides tools to create, retrieve, update and manage that data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Database stores data and DBMS is software which helps to manage the database.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Database is where data are kept and DBMS is used and it manages things and tables and information.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Primary key identify each row and it should be unique and not null.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Primary key is used for identifying and there are rows and it is important for database and it is unique.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "An inner join returns rows with matching values in both tables. A left join also retains every row from the left table.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Inner join gives matching rows and left join gives all rows from left table with matching rows from right table.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Join is used for tables and it connects data and there are many joins and they work with rows.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Normalization organizes relational tables to reduce unnecessary redundancy and update anomalies. It uses normal forms such as first, second and third normal form.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Normalization reduces duplicate data in tables and helps maintain consistency.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Normalization is making data normal and table is better and data is not repeated and it is useful.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "A foreign key references a candidate key in another or the same table. It helps enforce referential integrity between related records.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Foreign key connects two tables and it references a key in another table.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Foreign key is key and it connects and there is table and data and it is used in database.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "Machine learning uses data to identify patterns and build models that make predictions or decisions. Its methods include supervised and unsupervised learning.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Machine learning learns patterns from data and makes predictions. It is used in recommendation systems and image recognition.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Machine learning is computer learn data and make prediction and it is used for many things.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "Supervised learning trains on labelled examples. Unsupervised learning uses unlabelled data to discover patterns or groups.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Supervised learning uses labelled data and unsupervised learning uses unlabelled data.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Supervised and unsupervised are learning and one has labels and other doesn't and both are used for learning.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Overfitting occurs when a model fits training data too closely, including noise. This can reduce its performance on unseen data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Overfitting means model learns training data very well but performs badly on new data.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Overfitting is when model is fit and data and it learns more and then new data is not working.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "My greatest strength is persistence. When I face a difficult problem, I break it into smaller tasks and work through them systematically.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My strength is I am hardworking and I always try to learn new things and improve my skills.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "My strength are hard work and I learning new things and I am trying for improving.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "I sometimes spend too long checking small details. I am improving by setting priorities and allocating a fixed amount of time to each task.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "My weakness is public speaking. I am working on it by practising presentations and speaking in group discussions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My weakness is I cannot speak properly and I am trying and I will improve and I am working on this weakness.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "I worked on a college project with a team. We divided responsibilities, reviewed progress regularly and resolved problems through discussion.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "In my project there was problem and then we discussed and did some work and then the project was completed.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Project was difficult and we do work and some issue happen and then we solve it and finish the project.", "clarity": 2, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "When I disagree with a teammate, I listen to their reasoning, explain my view respectfully and work towards a solution that supports the team.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I listen to others and then I tell my opinion and we try to decide together.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "If teammate say something and I don't agree then I will say my idea and we will discuss and do work.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "I want to join this company because the role matches my skills and gives me an opportunity to learn, contribute and grow professionally.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I want to join because I like the company and I want to learn and use my skills.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Company is good and job is good and I want job because I need experience and I can do work and learn things.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "I am not sure about the answer. I would first review the relevant concepts, then test my understanding with a practical example.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I don't know this answer but I can learn it and try to understand it.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "I am not knowing this and maybe it is something about computer and I have to study and then I can answer.", "clarity": 2, "organization": 2, "grammar": 1, "conciseness": 2}
+{"text": "I am a final-year computer science student. I have worked with Java, Python and SQL, and I enjoy building projects and solving programming problems.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My name is Rahul and I am studying computer science and I know Java and Python and I have made projects and I want to learn more.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 2}
+{"text": "I am student of computer science and I have knowledge in Java and Python and I doing project and I want to improve myself.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "I plan my work by identifying urgent tasks, setting priorities and tracking progress. If a deadline changes, I adjust the plan and communicate early.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I make a list of tasks and do the important ones first. This helps me manage my time.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Time management is important and I do things and then I try to complete work and sometimes there are many tasks and I do them.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 1}
+{"text": "The program was not working. I checked the error message, found that a variable was null, and corrected the initialization.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "The program not working because variable was null and I checking error and then corrected it.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 3}
+{"text": "Program error. Variable. I was checking. Then null. It is corrected now.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "I first understood the requirement, divided the problem into smaller tasks, implemented each part and tested the final result.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "I understand requirement and then coding and testing the code after completing it.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Requirement coding testing. I did it and then the result was there. Problem solving is important.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A database index improves the speed of data retrieval. However, indexes require additional storage and can slow down some write operations.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Index is used in database for searching data faster but it needs storage also.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Index database search. Storage required. Writing operations can be slower. It helps retrieval.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 4}
+{"text": "A transaction is a logical unit of database work. ACID properties help ensure reliable transaction processing.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Transaction is a work in database and ACID properties helps to make it reliable.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Database transaction. ACID. Work. Reliable. It is something that database does.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "TCP is connection-oriented and provides reliable, ordered delivery of data. UDP is connectionless and does not guarantee delivery or ordering.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "TCP gives reliable delivery and UDP is connectionless. TCP is used when reliability is important.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "TCP reliable. UDP connectionless. Data delivery. Both are protocols. One is different from another.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "DNS translates domain names into IP addresses so that clients can locate servers using human-readable names.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "DNS convert domain name into IP address and help the browser find the server.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "DNS domain. IP address. Browser. Server. It is used when opening websites and names are there.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 4}
+{"text": "An IP address identifies a device or network interface using the Internet Protocol. It helps route packets across networks.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "IP address identify device in a network and it help to send data.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "IP address device network. Data sending. It is identification and routing. This is the main point.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "HTTP is an application-layer protocol used for communication between web clients and servers. HTTPS adds encryption through TLS.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "HTTP is used for communication between browser and server. HTTPS uses encryption to protect the communication.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "HTTP browser server. HTTPS encryption. Website communication. It is the protocol and it is used for web.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A Java HashMap stores key-value pairs. It uses hashing to locate entries efficiently and allows one null key.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "HashMap store key value pairs and uses hashing for finding values using keys.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "HashMap keys values. Hashing. It stores and searches. There is a key and value and it is a map.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Method overloading occurs when methods share a name but have different parameter lists. It is resolved at compile time in Java.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Method overloading means same method name with different parameters and it happens in Java.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Same name. Parameters. Method. Java. It is overloading and the methods are there and different.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "The Java garbage collector automatically reclaims memory occupied by objects that are no longer reachable. Developers cannot directly control the exact collection time.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Garbage collector removes objects which are not reachable and it helps memory management.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Garbage collector. Memory. Objects. It removes. Not reachable. Java uses it for memory and it is automatic.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A Python set stores unique elements. It is useful for removing duplicates and checking membership efficiently.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Set stores unique values and it is useful for removing duplicate elements.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Set unique. Duplicate removal. Elements. Python. It is used for values and membership checking.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A Python exception can be handled with try and except blocks. The finally block runs during cleanup whether an exception occurs or not.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Try and except is used for handling exception and finally block is used for cleanup.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Try except finally. Exception. Cleanup. It handles errors and the code continues sometimes.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 4}
+{"text": "A software development life cycle defines stages such as planning, requirements analysis, design, implementation, testing, deployment and maintenance.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "SDLC has planning, design, coding, testing and maintenance stages. It provides a structured development process.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Planning. Design. Coding. Testing. Maintenance. Software development. These are stages and it is used for projects.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Agile development uses short iterations and regular feedback. It allows teams to adapt to changing requirements throughout a project.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Agile uses short cycles and feedback and it helps teams adapt to changes.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Agile. Feedback. Short cycles. Changes. Team. It is development and the work happens in parts.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Unit testing checks individual components, while integration testing checks whether multiple components work together correctly.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Unit testing checks small parts and integration testing checks how components work together.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Unit testing component. Integration testing components together. Both testing and they are different types.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A primary key uniquely identifies a record. A candidate key is any minimal set of attributes that can uniquely identify a record.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Primary key uniquely identifies row and candidate key can also uniquely identify row.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Primary key. Candidate key. Rows. Unique. Attributes. Database tables and keys are used there.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Linear regression predicts a continuous numerical value by modelling the relationship between input features and a target variable.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Linear regression is used for predicting continuous values based on input features.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Linear regression. Continuous value. Features. Prediction. It is a model and data is used.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Logistic regression is commonly used for classification. It estimates class probabilities, often using the logistic function.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Logistic regression is used for classification and it predicts probability of a class.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Logistic regression. Classification. Probability. Classes. It is regression but it is used for classification.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "A decision tree makes predictions by applying a sequence of feature-based splits. Each internal node represents a test, and leaves represent predictions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Decision tree uses conditions to split data and reaches a prediction at a leaf node.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Decision tree. Split. Conditions. Leaves. Prediction. Data is divided and the result comes.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 4}
+{"text": "Overfitting occurs when a model learns training data too closely, including noise, and performs poorly on unseen data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Overfitting is when model performs well on training data but poorly on new data.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Overfitting. Training data. New data. Model. It learns too much and then prediction is bad.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "My immediate goal is to strengthen my technical skills and contribute to real projects. In the long term, I hope to take on greater responsibilities.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My short term goal is learning and my long term goal is to become a good professional.", "clarity": 4, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Short term. Learning. Long term. Career. I want growth and responsibilities and work in company.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I handled a disagreement by listening to both perspectives, discussing the evidence and agreeing on a practical solution with my teammate.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I listen to teammate and discuss the problem and then we find a solution together.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Teammate disagreement. I listen. Then talking. Problem. Solution. We worked and it was resolved.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 2}
+{"text": "I learn new technologies by reading documentation, following tutorials and building small projects to apply what I have learned.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I learn by watching tutorials and practicing coding and reading documentation.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Tutorial. Coding. Documentation. Learning. I do it and then I understand and use things.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I would approach a challenging task by clarifying the goal, identifying constraints, planning the steps and checking the result.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "First I understand the task and then I plan and complete it step by step.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Task. Plan. Steps. Complete. I do things and check and then the task is finished.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I prefer working in a team because it allows people to share ideas, divide responsibilities and learn from one another. I can also work independently when required.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "I like teamwork because we share ideas and help each other, but I can also work alone.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Teamwork. Alone. Ideas. Help. Work. I like both and people do things together and separately.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "When I receive feedback, I listen carefully, identify what I can improve and apply the suggestions to my next task.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I listen to feedback and try to improve my work based on the suggestions.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Feedback. Listen. Improve. Suggestions. Work. I take it and do better and learn things.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I stay motivated by setting achievable goals, tracking my progress and recognising the improvements I make along the way.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I set goals and complete them one by one. This helps me stay motivated.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Goals. Progress. Motivation. Work. I try and then I do things and keep going and it helps me.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I am interested in this role because it matches my technical interests and gives me a chance to contribute while learning from experienced colleagues.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "This role is interesting because I can learn and use my technical skills.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Role. Skills. Learning. Company. I want to work and learn and use things and grow.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "During my project, I faced a database connection issue. I checked the configuration, tested the connection separately and corrected the settings.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "In project database connection problem came and I checked configuration and then corrected settings.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Database. Project. Connection. I checked. Settings. Problem. It was fixed and then work continued.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I organise my day by listing tasks, estimating how long they will take and prioritising deadlines. I review the list as work progresses.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I make task list and complete important work first and then do remaining tasks.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Tasks. Deadlines. List. Work. I do important and then others and manage the day.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "If I make a mistake, I acknowledge it, understand why it happened, correct it and take steps to prevent it from happening again.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "If I make mistake then I accept it and correct it and learn from it.", "clarity": 4, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Mistake. Accept. Correct. Learn. I did it and then I try and improve and it is important.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I would describe myself as curious and consistent. I enjoy learning technical concepts and applying them through practical work.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am curious and I like learning new technical concepts and applying them in projects.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Curious. Learning. Technical. Projects. I like things and I do them and improve and it is good.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I prepare for an unfamiliar task by researching the topic, asking focused questions when needed and testing my understanding with a small example.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I research the topic and ask questions and then try a small example to understand it.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Research. Questions. Example. Topic. I try and understand and then do work and learn.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Class is blueprint and object is thing and methods are there and data also and everything happens inside.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 3}
+{"text": "Encapsulation combines data and methods in a class. Access modifiers help control access to the data.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Inheritance. Parent. Child. Gets properties. Code reuse. Java.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 4}
+{"text": "Polymorphism allows one interface or method name to represent different behaviours. In Java, method overloading and overriding are examples.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Constructor are called when object is created and it initialize the object values.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Python list can change after creation, but tuple cannot. Both are used to store collections of items.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Dictionary. Key. Value. Data. It stores and then we use it and get things.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 3}
+{"text": "A function is reusable code. We define it using def and call it whenever we need its functionality.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Python is easy and simple and it has many libraries and people use it and it is useful for many things and programming.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "Exception handling are used when program have errors and try except is there for handling it.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Stack follows LIFO. The last element inserted is the first one removed. Push and pop are its basic operations.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Queue first and last and elements and then remove and insert and it is used in computer.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 2}
+{"text": "Binary search checks the middle element of a sorted array. It repeatedly halves the search range, giving O(log n) time complexity.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Recursion is when a function calls itself. It needs a base case to stop the recursive calls.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Linked list nodes. Data. Address. Next. It is connected and elements are there.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 4}
+{"text": "Primary key uniquely identifies each row in a table. It cannot contain duplicate or null values.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Database is data and tables are there and DBMS manages it and it is used for storing information and retrieving it and many other things.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "Normalization reduces unnecessary data redundancy. It organizes tables into normal forms to improve data consistency.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Foreign key connects tables and it refers to primary key in another table.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Transaction. ACID. Database. Reliable. Data. It happens and then it is completed.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 4}
+{"text": "An operating system manages hardware, software, memory and processes. It also provides an interface for users and applications.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Process is program running and thread is small part and they are same but not same and operating system uses them.", "clarity": 2, "organization": 2, "grammar": 3, "conciseness": 2}
+{"text": "Deadlock occurs when processes wait indefinitely for resources held by one another. The system cannot make progress without intervention.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "CPU scheduling is used for selecting process and CPU gives execution and there are algorithms and process is waiting.", "clarity": 3, "organization": 2, "grammar": 2, "conciseness": 2}
+{"text": "Virtual memory. RAM. Disk. Pages. Process. It helps and memory is managed.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 1}
+{"text": "DNS translates domain names into IP addresses so that browsers can locate the correct servers.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "HTTP is used for communication and HTTPS is secure and it has encryption and websites use both and browsers connect.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 2}
+{"text": "IP address. Network. Device. Routing. It identifies things and data is sent.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 4}
+{"text": "TCP provides reliable, ordered data delivery. It uses acknowledgements and retransmission to handle lost packets.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Router is network device and it send packets between networks and choose route for data.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Supervised learning uses labelled training data. The model learns from input-output examples to predict outputs for new inputs.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Overfitting. Model learns training. New data. Prediction. It is not good and accuracy changes.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 3}
+{"text": "Classification predicts categories, while regression predicts numerical values. Both are common supervised learning tasks.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Machine learning is computer learning from data and then it makes predictions and it is used everywhere and there are many algorithms and models.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "Decision tree splits data based on conditions. Branches represent decisions and leaf nodes provide predictions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My strength is teamwork. I listen to others, share ideas and complete my responsibilities within the agreed time.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am hardworking and I do things and I work and then I try and I want to improve and become successful.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "My weakness is public speaking. I am improving by practising presentations and speaking in group discussions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Team. Work. People. Ideas. I do and others do and then the task happens.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 1}
+{"text": "I handled a project challenge by identifying the cause, discussing possible solutions with my teammates and testing the chosen solution.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Class data thing and function there and private and then it is all one and maybe secure.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Loop was going and then value and it stopped maybe because condition was something and I changed it.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Database has tables and things and one is connected and then key is there and it works.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Thread and process same running but different and memory is there and then execution happens.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "The model sees and learns and then it is more and the answer is not good because it knows too much.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "I did the task and then issue came and it was there and after that we did the thing to solve it.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Function calls itself and then again and it is like going and condition and after that stop.", "clarity": 3, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Network sends and receives and IP and address and then server is there and connection happens.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "The data is normal and repeated is less and table and relation and then it is good.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "I know Java and things are there and object is created and method and it happens in program.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "The array goes and index and value and then searching and it is found or not and then done.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Exception is when something and try catch and finally and it does the error and program.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "I was with people and work was there and then we talked and it happened and the result came.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "The key is primary and foreign and one is table and other is connecting and data is there.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "It predicts and data is given and then learning is there and it gives the output from the thing.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Java has classes and objects and we use them to write programs, but I cannot explain the exact difference clearly.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 3}
+{"text": "A loop repeats statements and it is useful when we want to do the same work many times in a program.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "A database stores information in tables and we can search the information, update it and use it when required.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "A process is running program and thread is inside it, and both are used when computer executes tasks.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Overfitting happens when the model learns training data too much and then it does not work properly on other data.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "I solve problems by trying different things and checking the result, but sometimes I am not sure which method is best.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 2}
+{"text": "Recursion is when a function calls itself and it continues until the condition becomes false or the base condition is reached.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "An IP address identifies a device on a network and it helps devices communicate, but there are different types of addresses.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Normalization reduces repeated data in database tables and makes the database better, especially when there is a lot of information.", "clarity": 3, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Inheritance allows one class to use properties from another class and it is helpful because we do not need to write everything again.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Binary search checks the middle element and then searches one side, and it is faster when the array is sorted.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Exception handling is used when errors happen and we write try and catch blocks so the program can handle them.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "I worked with my teammates and we shared ideas, but sometimes we had different opinions about how to complete the work.", "clarity": 4, "organization": 2, "grammar": 4, "conciseness": 3}
+{"text": "A primary key identifies a row and a foreign key connects tables, and both are important for database relationships.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Machine learning uses data to learn patterns and make predictions, but the result depends on the data used for learning.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "An object is created from a class and it contains data and methods, and we use objects to work with the class.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 2}
+{"text": "A stack follows last in first out and we can push and pop elements, which means the latest element comes out first.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "An operating system manages hardware and software resources and helps applications run, but it performs many other tasks too.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "TCP provides reliable communication and checks whether data reaches the destination, while UDP is used when speed is important.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "A tuple stores multiple values and it cannot be changed after creation, which makes it different from a list in Python.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "I want to join the company because I want to learn new technologies and work with people, and also improve my skills.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 2}
+{"text": "A deadlock happens when processes wait for resources held by each other and none of them can continue execution.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "A decision tree makes decisions using conditions and splits the data into branches until it reaches a prediction.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Polymorphism means one thing can take different forms and it allows the same method name to behave differently in different situations.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 2}
+{"text": "When I face a new problem, I first try to understand it and then search for a solution, but I may need help sometimes.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 2}
+{"text": "Class data and then function and private public thing is there and it happens.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Process running and memory and then CPU and something is executed there.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Database table key and row and it is same but different and unique thing happens.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Inheritance is when class and then parent child and things are coming and using it.", "clarity": 1, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "The network sends and then address and packets are there and it goes to the other thing.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Loop and function and again it is called and then the answer comes from the previous one.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Machine learning data and prediction and it learns the things from the output and input.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "The exception is there and error happens and then it is handled by the thing in the code.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Array index and values and storage is there and the elements are doing the access.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "I did the task and then the problem was there and I tried things and it became like that.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Java has classes and objects and they are used to write programs and many methods are present.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "A process is a program running in the system and threads are inside it and they do execution.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Primary key is used in database tables and it is unique and helps to identify the records.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Polymorphism means different forms and Java uses it with methods and objects in different ways.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A router connects networks and sends data packets and chooses where the data should go.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Recursion is a function calling itself and it keeps calling until the condition becomes true.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Python list can store values and we can add and remove values and change them later.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "An operating system manages the computer and it handles memory and processes and files.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A decision tree uses conditions and splits data into branches to make a prediction.", "clarity": 3, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "DNS changes website names into IP addresses and the browser uses the address to find servers.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "I try to learn new topics by reading and watching videos and then I practise some examples.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "When I have many tasks, I make a list and try to finish them one by one based on importance.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 3}
+{"text": "Encapsulation combines data and methods in a class and private variables help protect the data.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "An array stores multiple elements and each element can be accessed by its index number.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "A database index helps search records faster but it also needs additional storage space.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "I listen to my teammates and discuss the problem and then we try to decide what to do.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "Machine learning models learn patterns from training data and use them to predict new results.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Exception handling uses try and catch blocks and helps the program deal with errors.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "A linked list contains nodes and each node stores data and a reference to another node.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "I want to join the company because I can learn new skills and work on real projects.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Inheritance allows one class to acquire the properties and methods of another class, which supports code reuse.", "clarity": 3, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "A process has its own memory space, while threads within a process share memory and execute smaller tasks.", "clarity": 3, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I handle pressure by identifying urgent tasks first, dividing larger tasks into smaller steps and tracking my progress.", "clarity": 3, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "A primary key uniquely identifies each record in a table, while a foreign key links records between related tables.", "clarity": 3, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Overfitting occurs when a model learns the training data too closely and performs poorly on unseen data.", "clarity": 3, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Abstraction hides unnecessary implementation details and exposes only the essential features through a simple interface.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "A deadlock occurs when processes wait indefinitely for resources held by one another, preventing further execution.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "TCP provides reliable data transmission through acknowledgements, sequencing and retransmission of lost packets.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Logistic regression estimates the probability of a class by applying the logistic function to a weighted combination of input features.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "When debugging, I reproduce the error, inspect the relevant code, identify the cause and test the fix with suitable cases.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}

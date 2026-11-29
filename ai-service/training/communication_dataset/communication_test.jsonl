@@ -1,0 +1,46 @@
+{"text": "A database is used to store data. SQL is used to communicate with relational databases and retrieve information.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am a final year computer science student. I have learned Java, Python and SQL. I enjoy developing projects and improving my problem solving skills.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am hardworking. I like teamwork. I know programming. I want job. I am good. I can do everything.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "An inner join returns rows with matching values in both tables. A left join returns all rows from the left table and matching rows from the right table.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "I am interested in this role because it matches my programming skills. I also want to learn from experienced developers and contribute to the team.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "A process is a program in execution. It has its own process state and resources. Threads are execution units within a process.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Supervised learning uses labelled examples. The model learns the relationship between inputs and known outputs to make predictions.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Supervised learning uses data. Unsupervised learning also uses data. They are both machine learning methods and are useful.", "clarity": 3, "organization": 2, "grammar": 4, "conciseness": 3}
+{"text": "Virtual memory allows a process to use an address space larger than available physical memory. It uses secondary storage to support this abstraction.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Linked list contain nodes and each node have data and address of next node.", "clarity": 3, "organization": 3, "grammar": 1, "conciseness": 4}
+{"text": "Binary search find element and it checks middle and then goes somewhere and it is faster than linear search.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "Algorithm is like coding and then steps and output and it is something which computer does for solving.", "clarity": 2, "organization": 1, "grammar": 3, "conciseness": 2}
+{"text": "Encapsulation is wrapping data and methods together. It also helps protect data using access modifiers.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Polymorphism means one interface or method name can represent different behaviours depending on the object or arguments.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Polymorphism means many forms. In Java, method overloading and overriding demonstrate different forms of polymorphism.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "An interface defines a contract that implementing classes must follow. It supports abstraction and allows a class to implement multiple interfaces.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Exception handling manages exceptional situations during program execution. Java provides try, catch, finally, throw and throws for this purpose.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 3}
+{"text": "Exception handling helps to handle errors and we use try and catch blocks in Java.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "An inner join returns rows with matching values in both tables. A left join also retains every row from the left table.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My greatest strength is persistence. When I face a difficult problem, I break it into smaller tasks and work through them systematically.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "My strength is I am hardworking and I always try to learn new things and improve my skills.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "If teammate say something and I don't agree then I will say my idea and we will discuss and do work.", "clarity": 3, "organization": 2, "grammar": 1, "conciseness": 3}
+{"text": "Company is good and job is good and I want job because I need experience and I can do work and learn things.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "Index is used in database for searching data faster but it needs storage also.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Transaction is a work in database and ACID properties helps to make it reliable.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "TCP reliable. UDP connectionless. Data delivery. Both are protocols. One is different from another.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Method overloading means same method name with different parameters and it happens in Java.", "clarity": 3, "organization": 3, "grammar": 2, "conciseness": 4}
+{"text": "Try except finally. Exception. Cleanup. It handles errors and the code continues sometimes.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 4}
+{"text": "Agile. Feedback. Short cycles. Changes. Team. It is development and the work happens in parts.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "My immediate goal is to strengthen my technical skills and contribute to real projects. In the long term, I hope to take on greater responsibilities.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "First I understand the task and then I plan and complete it step by step.", "clarity": 4, "organization": 3, "grammar": 3, "conciseness": 4}
+{"text": "Curious. Learning. Technical. Projects. I like things and I do them and improve and it is good.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Research. Questions. Example. Topic. I try and understand and then do work and learn.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Python list can change after creation, but tuple cannot. Both are used to store collections of items.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "Dictionary. Key. Value. Data. It stores and then we use it and get things.", "clarity": 2, "organization": 2, "grammar": 2, "conciseness": 3}
+{"text": "Binary search checks the middle element of a sorted array. It repeatedly halves the search range, giving O(log n) time complexity.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "HTTP is used for communication and HTTPS is secure and it has encryption and websites use both and browsers connect.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 2}
+{"text": "Machine learning is computer learning from data and then it makes predictions and it is used everywhere and there are many algorithms and models.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 1}
+{"text": "My strength is teamwork. I listen to others, share ideas and complete my responsibilities within the agreed time.", "clarity": 4, "organization": 4, "grammar": 4, "conciseness": 4}
+{"text": "It predicts and data is given and then learning is there and it gives the output from the thing.", "clarity": 2, "organization": 1, "grammar": 2, "conciseness": 2}
+{"text": "Overfitting happens when the model learns training data too much and then it does not work properly on other data.", "clarity": 4, "organization": 3, "grammar": 4, "conciseness": 3}
+{"text": "Database table key and row and it is same but different and unique thing happens.", "clarity": 1, "organization": 1, "grammar": 2, "conciseness": 3}
+{"text": "Inheritance is when class and then parent child and things are coming and using it.", "clarity": 1, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "An operating system manages the computer and it handles memory and processes and files.", "clarity": 3, "organization": 2, "grammar": 3, "conciseness": 3}
+{"text": "A decision tree uses conditions and splits data into branches to make a prediction.", "clarity": 3, "organization": 3, "grammar": 4, "conciseness": 4}
+{"text": "Encapsulation combines data and methods in a class and private variables help protect the data.", "clarity": 3, "organization": 3, "grammar": 3, "conciseness": 4}

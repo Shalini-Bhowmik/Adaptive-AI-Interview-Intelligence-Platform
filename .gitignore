@@ -1,0 +1,61 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AI model weights, adapters and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.model
+model_data/
+checkpoints/
+best_adapter/
+
+# Large audio and generated files
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.zip
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Java compiled files
+*.class
+*.jar
+target/
+build/
+out/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
