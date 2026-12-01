@@ -59,3 +59,4 @@ desktop.ini
 # Logs and temporary files
 *.log
 *.tmp
+ai-service/communication_model_v2/

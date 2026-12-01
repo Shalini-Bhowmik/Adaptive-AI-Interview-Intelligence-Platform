@@ -3,6 +3,19 @@ from speech.transcribe_audio import transcribe_audio
 from evaluation.combined_evaluator import evaluate_complete_answer
 from models.qwen_evaluator import evaluate_with_qwen
 
+from src.communication.communication_predictor import (
+    load_communication_model,
+    evaluate_communication
+)
+
+
+# Load Communication Quality Model V2 once
+print("\nLoading Communication Quality Model V2...")
+
+communication_model, communication_tokenizer, communication_device, communication_config = (
+    load_communication_model()
+)
+
 
 def process_candidate_answer(
     audio_path,
@@ -51,10 +64,35 @@ def process_candidate_answer(
     print("Feedback:", qwen_result["feedback"])
     print("====================================")
 
+    # Step 4: Communication Quality Model V2
+    communication_result = evaluate_communication(
+        transcription,
+        communication_model,
+        communication_tokenizer,
+        communication_device,
+        communication_config
+    )
+
+    print("\n========== COMMUNICATION QUALITY V2 ==========")
+
+    for dimension, result in communication_result.items():
+        print(
+            dimension.capitalize(),
+            ":",
+            result["score"],
+            "-",
+            result["label"],
+            "| Confidence:",
+            result["confidence"]
+        )
+
+    print("===============================================")
+
     return {
         "transcription": transcription,
         "similarity_and_concepts": combined_result,
-        "qwen_evaluation": qwen_result
+        "qwen_evaluation": qwen_result,
+        "communication_evaluation": communication_result
     }
 
 
