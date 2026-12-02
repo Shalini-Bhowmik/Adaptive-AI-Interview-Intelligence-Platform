@@ -3,7 +3,7 @@ from speech.transcribe_audio import transcribe_audio
 from evaluation.combined_evaluator import evaluate_complete_answer
 from models.qwen_evaluator import evaluate_with_qwen
 
-from src.communication.communication_predictor import (
+from communication.communication_predictor import (
     load_communication_model,
     evaluate_communication
 )
