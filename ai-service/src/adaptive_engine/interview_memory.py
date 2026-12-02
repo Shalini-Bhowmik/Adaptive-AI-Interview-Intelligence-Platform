@@ -5,6 +5,7 @@ class InterviewMemory:
 
         self.interview_history = []
         self.concept_mistakes = {}
+        self.contradictions = []
 
     def add_interaction(
         self,
@@ -12,7 +13,8 @@ class InterviewMemory:
         candidate_answer,
         classification,
         missing_concepts,
-        followup_question=None
+        followup_question=None,
+        detected_contradictions=None
     ):
 
         interaction = {
@@ -20,7 +22,8 @@ class InterviewMemory:
             "candidate_answer": candidate_answer,
             "classification": classification,
             "missing_concepts": missing_concepts,
-            "followup_question": followup_question
+            "followup_question": followup_question,
+            "detected_contradictions": detected_contradictions or []
         }
 
         self.interview_history.append(interaction)
@@ -31,6 +34,9 @@ class InterviewMemory:
                 self.concept_mistakes[concept] = 0
 
             self.concept_mistakes[concept] += 1
+
+        if detected_contradictions:
+            self.contradictions.extend(detected_contradictions)
 
     def get_interview_history(self):
 
@@ -53,3 +59,7 @@ class InterviewMemory:
             }
             for item in self.interview_history
         ]
+
+    def get_contradictions(self):
+
+        return self.contradictions
